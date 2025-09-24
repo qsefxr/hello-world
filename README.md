@@ -1,4 +1,1 @@
-# hello-world
-This repository is for practicing the GitHub Flow.
-
-24.09.25 "Test change"
+![zxc](https://github.com/user-attachments/assets/5febaad9-20de-417e-9072-b0a5e801d233)
